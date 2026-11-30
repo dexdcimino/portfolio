@@ -264,7 +264,8 @@ export default {
    "type": "Accelerator",
    "amount": "$500K for 10% (SAFE) + up to $500K follow-on",
    "url": "https://a16z.com/applications-for-a16z-speedrun-sr008-are-now-open/",
-   "note": "Tier 3 shelf (Oct 18, 2026). Applications OPEN until Nov 1, 2026; 12 weeks in-person in SF, Feb-Apr 2027. 20x the current need plus relocation ,  shelf unless Dex wants the swing."
+   "note": "Tier 3 shelf (Oct 18, 2026). Applications OPEN until Nov 1, 2026; 12 weeks in-person in SF, Feb-Apr 2027. 20x the current need plus relocation ,  shelf unless Dex wants the swing.",
+   "ruling": "Rejected Nov 30, 2026"
   },
   {
    "id": "bk34",
@@ -775,7 +776,12 @@ export default {
    "name": "ERA Winter 2027",
    "status": "Rejected Nov 29, 2026",
    "note": "Not a row in the October app list. Submitted Nov 2, 2026. Decision email Nov 29, 2026 from Sophia Puccini at ERA: not invited to the Winter 2027 cohort. ERA encouraged reapplying; Summer 2027 applications open February 2027."
+  },
+  {
+   "name": "a16z Speedrun SR008",
+   "status": "Rejected Nov 30, 2026",
+   "note": "Its row is in the list below and carries the same flag. Submitted Nov 1, 2026. Decision email Nov 30, 2026 from the speedrun team: not moving forward this cycle, not a reflection of what is being built, only a small number selected. Many selected teams applied more than once; reapplying encouraged. No personalized feedback offered."
   }
  ],
- "stalenessNote": "Reconciled Nov 29, 2026. Submitted: Techstars and Angel Club (Nov 16), Basis, Mozilla LOI, Skip and Verizon (Nov 25). Pitches sent Nov 25: Banana Capital, Dreamhaven, and a note to Human Capital after its applications closed. Denied: Awesome Foundation, November round (Nov 25), and ERA Winter 2027 (Nov 29). Dropped: Start-Up Chile (Nov 20). Closed: Papermark (Nov 18). Indie Fund is filled awaiting Dex video; Boost VC waits on the same video (deadline Dec 1); Sputnik ATX winter applications are not open yet. The underlying list is the October app copy."
+ "stalenessNote": "Reconciled Nov 30, 2026. Submitted: Techstars and Angel Club (Nov 16), Basis, Mozilla LOI, Skip and Verizon (Nov 25). Pitches sent Nov 25: Banana Capital, Dreamhaven, and a note to Human Capital after its applications closed. Denied: Awesome Foundation, November round (Nov 25), ERA Winter 2027 (Nov 29), and a16z Speedrun SR008 (Nov 30). Dropped: Start-Up Chile (Nov 20). Closed: Papermark (Nov 18). Indie Fund is filled awaiting Dex video; Boost VC waits on the same video (deadline Dec 1); Sputnik ATX winter applications are not open yet. The underlying list is the October app copy."
 };
