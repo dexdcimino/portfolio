@@ -764,8 +764,8 @@ export default {
   },
   {
    "name": "Boost VC Fellowship",
-   "status": "Not yet submitted, deadline Dec 1, 2026",
-   "note": "Not a row in the October app list. Waiting on Dex's video (founder clip plus gameplay, under 2 minutes). Safe submit day Nov 30, 2026."
+   "status": "Not yet submitted, deadline Dec 9, 2026 (extended)",
+   "note": "Not a row in the October app list. Waiting on Dex's video (founder clip plus gameplay, under 2 minutes). Deadline extended to Dec 9, 2026 per the official Boost page (checked Dec 1, 2026); safe submit day Dec 8, 2026."
   },
   {
    "name": "Sputnik ATX",
@@ -783,5 +783,5 @@ export default {
    "note": "Its row is in the list below and carries the same flag. Submitted Nov 1, 2026. Decision email Nov 30, 2026 from the speedrun team: not moving forward this cycle, not a reflection of what is being built, only a small number selected. Many selected teams applied more than once; reapplying encouraged. No personalized feedback offered."
   }
  ],
- "stalenessNote": "Reconciled Nov 30, 2026. Submitted: Techstars and Angel Club (Nov 16), Basis, Mozilla LOI, Skip and Verizon (Nov 25). Pitches sent Nov 25: Banana Capital, Dreamhaven, and a note to Human Capital after its applications closed. Denied: Awesome Foundation, November round (Nov 25), ERA Winter 2027 (Nov 29), and a16z Speedrun SR008 (Nov 30). Dropped: Start-Up Chile (Nov 20). Closed: Papermark (Nov 18). Indie Fund is filled awaiting Dex video; Boost VC waits on the same video (deadline Dec 1); Sputnik ATX winter applications are not open yet. The underlying list is the October app copy."
+ "stalenessNote": "Reconciled Nov 30, 2026. Submitted: Techstars and Angel Club (Nov 16), Basis, Mozilla LOI, Skip and Verizon (Nov 25). Pitches sent Nov 25: Banana Capital, Dreamhaven, and a note to Human Capital after its applications closed. Denied: Awesome Foundation, November round (Nov 25), ERA Winter 2027 (Nov 29), and a16z Speedrun SR008 (Nov 30). Dropped: Start-Up Chile (Nov 20). Closed: Papermark (Nov 18). Indie Fund is filled awaiting Dex video; Boost VC waits on the same video (deadline extended to Dec 9, 2026); Sputnik ATX winter applications are not open yet. The underlying list is the October app copy."
 };
