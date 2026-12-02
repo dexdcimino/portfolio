@@ -82,7 +82,7 @@ export default {
    "co": "Insomniac Games",
    "role": "VFX Artist ,  contract",
    "pay": "$75-85/hr (posted)",
-   "why": "Remote AAA contract; VFX specialty. (Open as of Oct 8.)",
+   "why": "Remote AAA contract; VFX specialty. (Open as of Oct 8.) REJECTED 2026-11-24: Sony emailed Dex that Insomniac Games moved forward with other candidates for the position he applied to.",
    "url": "https://job-boards.greenhouse.io/insomniac/jobs/6192046004",
    "pillar": "Apply",
    "kind": "role"
@@ -302,7 +302,7 @@ export default {
    "co": "VRChat",
    "role": "Unity Technical Artist, Event Pipeline",
    "pay": "Not posted",
-   "why": "UGC social platform like Roblox; asset validation and tools. Wants Unity/C#. (Open as of Oct 8.)",
+   "why": "UGC social platform like Roblox; asset validation and tools. Wants Unity/C#. (Open as of Oct 8.) REJECTED 2026-11-25: VRChat emailed Dex that they moved forward with other candidates for the Unity Technical Artist, Event Pipeline role.",
    "url": "https://jobs.lever.co/vrchat/e9aecc1d-9e3f-4232-95ea-01fff6dfe222",
    "pillar": "Apply",
    "kind": "role",
@@ -1704,7 +1704,7 @@ export default {
    "co": "Mob Entertainment",
    "role": "Senior Character Artist",
    "pay": "Denver, CO band $95,000 - $120,000 USD annually; all other US locations $82,000 - $102,000; top metro bands $110,000...",
-   "why": "Research lead, jobs lane wave 9 (Nov 6, 2026), research only, not submitted. No, established independent game studio. The posting itself calls Mob a startup multimedia studio; it is recorded here as an independent studio, not a funded startup. Pay: Denver, CO band $95,000 - $120,000 USD annually; all other US locations $82,000 - $102,000; top metro bands $110,000 - $137,000. Benefits include profit sharing on top of the stated base salary. Verification: Employer verified. Mob's own Greenhouse board and the careers page at https://mobentertainment.com/careers both list the role; full posting text read 2026-11-06. Flags: The posting names Blender among its tools; Dex never claims Blender, and Maya, ZBrush, and Substance Painter are all named and claimed. The 5 or more years character artist ask is met by his record as written in Part A. Deadline: None stated. Fit: Character and creature modeling and texturing for a hit indie franchise, remote in the US, at a Denver band that clears the floor.",
+   "why": "Research lead, jobs lane wave 9 (Nov 6, 2026), research only, not submitted. No, established independent game studio. The posting itself calls Mob a startup multimedia studio; it is recorded here as an independent studio, not a funded startup. Pay: Denver, CO band $95,000 - $120,000 USD annually; all other US locations $82,000 - $102,000; top metro bands $110,000 - $137,000. Benefits include profit sharing on top of the stated base salary. Verification: Employer verified. Mob's own Greenhouse board and the careers page at https://mobentertainment.com/careers both list the role; full posting text read 2026-11-06. Flags: The posting names Blender among its tools; Dex never claims Blender, and Maya, ZBrush, and Substance Painter are all named and claimed. The 5 or more years character artist ask is met by his record as written in Part A. Deadline: None stated. Fit: Character and creature modeling and texturing for a hit indie franchise, remote in the US, at a Denver band that clears the floor. REJECTED 2026-11-25: Mob Entertainment emailed Dex through Greenhouse that they moved forward with other candidates for the Project Hire Senior Character Artist role, so an application was on file despite this card's research-only note.",
    "url": "https://job-boards.greenhouse.io/mobentertainment",
    "pillar": "Apply",
    "kind": "role"
@@ -3376,6 +3376,15 @@ export default {
    "pay": "Annual Salary Range $109,240 to $133,830 USD.",
    "why": "No numeric years bar, a portfolio ask around character and accessory design, and Photoshop named, all inside his art foundation. Flags: the seat is concept art first, with 3D limited to reviewing contractor models, Illustrator is named and is not in his claimed kit, and the seat is hybrid in San Mateo, onsite Tuesday to Thursday.",
    "url": "https://hitmarker.net/jobs/roblox-3d-visual-artist-short-term-5631957",
+   "pillar": "Apply",
+   "kind": "role"
+  },
+  {
+   "id": "o297",
+   "co": "CivAI",
+   "role": "Member of Technical Staff",
+   "pay": "Not recorded",
+   "why": "SUBMITTED Oct 22, 2026 (Berkeley role). REJECTED 2026-12-01: Andrew Yoon at CivAI emailed Dex that they are not moving forward with his candidacy. Backfill: this application was missing from the board until its outcome was recorded on Dec 1, 2026.",
    "pillar": "Apply",
    "kind": "role"
   }
