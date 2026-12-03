@@ -20,7 +20,7 @@ import '../lib/music-embeds.js';
 const API = '/api/music/playlist';
 const MEDIA_API = '/api/music/media';
 const MANIFEST = '/assets/music/tracks.json';
-const SYNC_MS = 2000;
+const SYNC_MS = 30000; // each sync is a Vercel function call: never faster than 30 s (paused while hidden, refreshed on return)
 const ORIGIN = 'https://www.youtube-nocookie.com';
 const STALL = 12000;
 const RESTART_AFTER = 5;
