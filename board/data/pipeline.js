@@ -1254,7 +1254,7 @@ export default {
    "co": "Cohere",
    "role": "Forward Deployed Engineer, Agentic Platform",
    "pay": "Not recorded",
-   "why": "SUBMITTED Oct 12 via Ashby (FDE lane, confirmation received). Backfill card added Oct 13.",
+   "why": "SUBMITTED Oct 12 via Ashby (FDE lane, confirmation received). Backfill card added Oct 13. REJECTED 2026-12-05: Cohere emailed Dex that the Forward Deployed Engineer, Agentic Platform role was filled before they considered his candidacy.",
    "url": "https://jobs.ashbyhq.com/cohere/b0bcef37-1d20-414f-aade-c54942d63df9/application",
    "pillar": "Apply",
    "kind": "role"
